@@ -1,3 +1,6 @@
+* **TODO: Put this stuff in the issue tracker where it should have been all along.**
+
+
 * DONE: Get LEDs working
 
 * DONE: Get speaker to make noises
